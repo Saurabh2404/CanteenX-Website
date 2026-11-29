@@ -5,7 +5,7 @@ async function readAsset() {
   const db = process.env.HERO_DATABASE_NAME
     ? connection.useDb(process.env.HERO_DATABASE_NAME, { useCache: true })
     : connection;
-  return db.collection("website_assets").findOne({ _id: "homepage-hero" });
+  return db.collection("website_assets").findOne({ _id: "homepage-hero" }, { maxTimeMS: 5000 });
 }
 const snapshot = (globalThis.__canteenWebsiteHero ??=
   createSnapshotCache(readAsset));
