@@ -7,9 +7,10 @@ import { PageSeo } from "@/components/page-seo";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 type Props = { product: Product };
 export const getStaticPaths: GetStaticPaths = async () => {
-  const { products } = await apiFetch<{ products: Product[] }>("/products");
   return {
-    paths: products.slice(0, 4).map((p) => ({ params: { productId: p.slug } })),
+    // Generate and cache the full server-rendered page on its first request.
+    // Deployment must not depend on a live catalogue connection.
+    paths: [],
     fallback: "blocking",
   };
 };
