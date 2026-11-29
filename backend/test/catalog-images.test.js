@@ -3,21 +3,23 @@ import assert from "node:assert/strict";
 import mongoose from "mongoose";
 import Product from "../src/models/Product.js";
 import Sale from "../src/models/Sale.js";
-test("catalogue and 24 concurrent image requests share a single read; updated image bytes change the public URL", async () => {
+test("concurrent image requests share a targeted read; catalogue excludes image bodies and updates versions", async () => {
   const original = {
     connect: mongoose.connect,
-    find: Product.find,
+    aggregateProducts: Product.aggregate,
     aggregate: Sale.aggregate,
     now: Date.now,
     uri: process.env.MONGO_URI,
   };
   let clock = 100000,
     reads = 0,
+    imageReads = 0,
     connections = 0,
     sales = 0,
     image = "data:image/png;base64,iVBORw0KGgo=";
   Date.now = () => clock;
   process.env.MONGO_URI = "mongodb://example.invalid/test";
+  delete globalThis.__canteenWebsiteImages;
   delete globalThis.__canteenWebsiteCatalog;
   globalThis.__canteenWebsiteMongo = { promise: null, retryAfter: 0 };
   mongoose.connect = async (_uri, options) => {
@@ -27,21 +29,18 @@ test("catalogue and 24 concurrent image requests share a single read; updated im
     assert.equal(options.autoIndex, false);
     return mongoose;
   };
-  Product.find = () => {
-    reads++;
+  Product.aggregate = (pipeline) => {
+    const isImage = Boolean(pipeline[0].$match);
+    if (isImage) imageReads++;
+    else {
+      reads++;
+      assert.equal(pipeline[0].$project.image, undefined);
+      assert.ok(pipeline[0].$project.imageKey);
+    }
     return {
-      select() {
-        return this;
-      },
-      batchSize(size) {
-        assert.equal(size, 50);
-        return this;
-      },
-      lean() {
-        return this;
-      },
-      async maxTimeMS() {
+      async option() {
         await new Promise((r) => setTimeout(r, 5));
+        if (isImage && pipeline[0].$match.productId !== 42) return [];
         return [
           {
             _id: "abc",
@@ -49,7 +48,8 @@ test("catalogue and 24 concurrent image requests share a single read; updated im
             name: "Tea",
             selling: 80,
             mrp: 100,
-            image,
+            ...(isImage ? { image } : { hasImage: true }),
+            imageKey: image.endsWith("Y2hhbmdlZA==") ? "2" : "1",
           },
         ];
       },
@@ -67,8 +67,9 @@ test("catalogue and 24 concurrent image requests share a single read; updated im
     const images = await Promise.all(
       Array.from({ length: 24 }, () => service.getProductImage("42")),
     );
-    assert.equal(reads, 1);
-    assert.equal(sales, 1);
+    assert.equal(reads, 0);
+    assert.equal(imageReads, 1);
+    assert.equal(sales, 0);
     assert.equal(connections, 1);
     assert.ok(images.every((i) => i.type === "image/png"));
     const before = (await service.getPublicCatalog()).products[0];
@@ -89,12 +90,13 @@ test("catalogue and 24 concurrent image requests share a single read; updated im
     );
   } finally {
     mongoose.connect = original.connect;
-    Product.find = original.find;
+    Product.aggregate = original.aggregateProducts;
     Sale.aggregate = original.aggregate;
     Date.now = original.now;
     if (original.uri === undefined) delete process.env.MONGO_URI;
     else process.env.MONGO_URI = original.uri;
     delete globalThis.__canteenWebsiteCatalog;
+    delete globalThis.__canteenWebsiteImages;
     delete globalThis.__canteenWebsiteMongo;
   }
 });

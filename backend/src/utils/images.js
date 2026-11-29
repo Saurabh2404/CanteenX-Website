@@ -13,8 +13,19 @@ export function decodeProductImage(value) {
   };
 }
 export function productImageUrl(product) {
+  if (
+    /^\/api\/images\/products\/(\d+|[a-f\d]{24})\/[a-f\d]{16}$/.test(
+      product.image || "",
+    )
+  )
+    return product.image;
   const image = decodeProductImage(product.image);
   return image ? `/api/images/products/${product.slug}/${image.version}` : "";
+}
+export function mongoImageVersion(key) {
+  return /^-?\d+$/.test(String(key))
+    ? BigInt.asUintN(64, BigInt(key)).toString(16).padStart(16, "0")
+    : "";
 }
 export function publicProduct(product) {
   return { ...product, image: productImageUrl(product) };

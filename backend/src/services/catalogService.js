@@ -4,6 +4,7 @@ import {
   decodeProductImage,
   publicProduct,
   uniqueCategoryPhotos,
+  mongoImageVersion,
 } from "../utils/images.js";
 import { connectDatabase } from "../config/database.js";
 import Product from "../models/Product.js";
@@ -14,13 +15,31 @@ import {
   discountedBestSellers,
 } from "../utils/catalogRules.js";
 let popularity;
+const imageKey = {
+  $toString: { $toHashedIndexKey: { $ifNull: ["$image", ""] } },
+};
 async function readCatalog() {
   await connectDatabase();
-  const records = await Product.find({})
-    .select("_id productId name selling mrp image")
-    .batchSize(50)
-    .lean()
-    .maxTimeMS(8000);
+  // Hash images inside MongoDB; never transfer the entire encoded inventory
+  // just to render a page. This aggregation performs no database writes.
+  const records = await Product.aggregate([
+    {
+      $project: {
+        _id: 1,
+        productId: 1,
+        name: 1,
+        selling: 1,
+        mrp: 1,
+        imageKey,
+        hasImage: {
+          $regexMatch: {
+            input: { $ifNull: ["$image", ""] },
+            regex: "^data:image/(webp|png|jpeg);base64,",
+          },
+        },
+      },
+    },
+  ]).option({ maxTimeMS: 8000 });
   let popularityAvailable = true;
   try {
     if (!popularity || popularity.expires < Date.now()) {
@@ -80,7 +99,9 @@ async function readCatalog() {
       popularityRank: popularityAvailable
         ? (popularity?.ranks.get(String(p._id)) ?? 0)
         : 0,
-      image: typeof p.image === "string" && p.image ? p.image : "",
+      image: p.hasImage
+        ? `/api/images/products/${p.productId ?? p._id}/${mongoImageVersion(p.imageKey)}`
+        : "",
     }));
   products.sort(
     (a, b) =>
@@ -115,12 +136,39 @@ export async function getHomeData() {
       : [],
   };
 }
+const imageSnapshots = (globalThis.__canteenWebsiteImages ??= new Map());
 export async function getProductImage(slug, version) {
-  const data = await snapshot.get({ allowStale: true });
-  for (const source of [data, snapshot.previous()]) {
-    const product = source?.products.find((p) => p.slug === slug);
-    const image = decodeProductImage(product?.image);
-    if (image && (!version || image.version === version)) return image;
+  if (!/^(\d+|[a-f\d]{24})$/i.test(slug)) return null;
+  let cache = imageSnapshots.get(slug);
+  if (!cache) {
+    cache = createSnapshotCache(async () => {
+      const connection = await connectDatabase();
+      const match = /^\d+$/.test(slug)
+        ? { productId: Number(slug) }
+        : { _id: new connection.base.Types.ObjectId(slug) };
+      const [record] = await Product.aggregate([
+        { $match: match },
+        { $limit: 1 },
+        { $project: { image: 1, imageKey } },
+      ]).option({ maxTimeMS: 5000 });
+      const image = decodeProductImage(record?.image);
+      return image
+        ? {
+            ...image,
+            legacyVersion: image.version,
+            version: mongoImageVersion(record.imageKey),
+          }
+        : null;
+    });
+    if (imageSnapshots.size >= 200)
+      imageSnapshots.delete(imageSnapshots.keys().next().value);
+    imageSnapshots.set(slug, cache);
+  }
+  const current = await cache.get({ allowStale: true });
+  for (const image of [current, cache.previous()]) {
+    if (!image) continue;
+    if (!version || version === image.version) return image;
+    if (version === image.legacyVersion) return { ...image, version };
   }
   return null;
 }
