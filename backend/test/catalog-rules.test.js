@@ -10,6 +10,9 @@ test("discount reflects savings and rejects invalid MRP", () => {
 test("distinct food, beverages, cleaning and cookware categories", () => {
   for (const [name, category] of [
     ["Tata Tea Gold (500gm)", "beverages"],
+    ["Britannia ToastEA", "food"],
+    ["Horlicks Container 500gm", "beverages"],
+    ["Mustard Oil Bottle 1L", "cooking-foods"],
     ["Comfort Fabric Conditioner 210ml", "cleaning"],
     ["Moong Dal 1Kg", "cooking-foods"],
     ["Milton Steel Lunch Box", "cooking-items"],

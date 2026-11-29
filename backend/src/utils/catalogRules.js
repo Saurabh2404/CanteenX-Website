@@ -16,13 +16,7 @@ export function classifyProduct(name) {
   )
     return "cleaning";
   if (
-    /cooktop|mixer|grinder|utensil|milton|bottle|lunch|steel|foil|cooker|pan\b|tawa|kadai|spoon|plate|glass|flask|container|tiffin/i.test(
-      name,
-    )
-  )
-    return "cooking-items";
-  if (
-    /bournvita|horlicks|complan|tea\b|chai|coffee|nescafe|bru\b|pepsi|coca|sprite|fanta|thums|maaza|frooti|juice|drink|beverage|tata tea|pansari chai/i.test(
+    /bournvita|horlicks|complan|\btea\b|chai|coffee|nescafe|bru\b|pepsi|coca|sprite|fanta|thums|maaza|frooti|juice|drink|beverage|tata tea|pansari chai/i.test(
       name,
     )
   )
@@ -39,6 +33,12 @@ export function classifyProduct(name) {
     )
   )
     return "food";
+  if (
+    /cooktop|mixer|grinder|utensil|milton|bottle|lunch|steel|foil|cooker|pan\b|tawa|kadai|spoon|plate|glass|flask|container|tiffin/i.test(
+      name,
+    )
+  )
+    return "cooking-items";
   return "daily-items";
 }
 export function discount(price, mrp) {
