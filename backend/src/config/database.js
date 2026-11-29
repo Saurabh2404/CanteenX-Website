@@ -22,7 +22,7 @@ export async function connectDatabase() {
       maxConnecting: 1,
       maxIdleTimeMS: 10000,
       waitQueueTimeoutMS: 20000,
-      socketTimeoutMS: 15000,
+      socketTimeoutMS: 60000,
       serverSelectionTimeoutMS: 10000,
       connectTimeoutMS: 10000,
       retryReads: true,
