@@ -16,7 +16,8 @@ export async function getHeroMetadata() {
         url: `/api/images/hero/${asset.version}`,
         width: asset.width,
         height: asset.height,
-        sourceCount: asset.sourceCount,
+        sourceCount: asset.sourceCount ?? 0,
+        alt: asset.alt || "Grocery and everyday essentials from our canteen",
       }
     : null;
 }

@@ -37,6 +37,7 @@ type HomeProps = {
     width: number;
     height: number;
     sourceCount: number;
+    alt?: string;
   } | null;
   categoryProducts: Product[];
   bestSellers: Product[];
@@ -140,14 +141,19 @@ export default function Home({
           </div>
         </div>
         <div className="hero-photo grocery-hero">
-          <span className="photo-label">FROM OUR CANTEEN SHELVES</span>
+          <span className="photo-label">
+            EVERYDAY ESSENTIALS · EXTRAORDINARY VALUE
+          </span>
           <div className="inventory-hero">
             {heroImage ? (
               <img
                 src={heroImage.url}
                 width={heroImage.width}
                 height={heroImage.height}
-                alt={`${heroImage.sourceCount} grocery and everyday essentials from our canteen inventory`}
+                alt={
+                  heroImage.alt ||
+                  "Groceries, personal care and household essentials at Ardh Sainik Canteen Kanti"
+                }
                 fetchPriority="high"
                 decoding="async"
               />
@@ -187,6 +193,11 @@ export default function Home({
             Browse all products <ArrowUpRight size={18} />
           </Link>
         </div>
+        <p className="section-description">
+          From the kitchen cupboard to your daily care routine, explore
+          essentials for every corner of your home. These previews use distinct
+          product photos maintained in our canteen inventory.
+        </p>
         <div className="category-grid">
           {categories.map((c, i) => (
             <Link
