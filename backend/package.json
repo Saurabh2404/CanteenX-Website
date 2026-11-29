@@ -7,7 +7,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "mongoose": "^8.24.5"
+    "mongoose": "^8.24.11"
   },
   "main": "src/index.js",
   "types": "src/index.d.ts",
