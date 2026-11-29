@@ -14,13 +14,15 @@ export const site = {
   mapsUrl: "https://www.google.com/maps?cid=1937612327649874251",
   reviewUrl: "https://www.google.com/maps?cid=1937612327649874251",
   hours: "",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61593315582446",
+  instagramUrl: "https://www.instagram.com/ardhsainikcanteenkanti/",
 };
 export const categories = [
   {
     slug: "food",
     name: "Food & snacks",
     hindi: "खाद्य पदार्थ और नाश्ता",
-    detail: "Dates, muesli and packaged foods",
+    detail: "Biscuits, nuts, cereals and packaged snacks",
     tone: "peach",
   },
   {
@@ -48,7 +50,7 @@ export const categories = [
     slug: "cooking-items",
     name: "Kitchen & cookware",
     hindi: "रसोई के उपकरण",
-    detail: "Cooktops and kitchen appliances",
+    detail: "Kitchen tools, containers and everyday cookware",
     tone: "sand",
   },
   {

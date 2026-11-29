@@ -10,8 +10,8 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
       <Header />
       {children}
       <SocialLinks
-        facebookUrl={process.env.NEXT_PUBLIC_FACEBOOK_URL}
-        instagramUrl={process.env.NEXT_PUBLIC_INSTAGRAM_URL}
+        facebookUrl={site.facebookUrl}
+        instagramUrl={site.instagramUrl}
       />
       <footer>
         <div className="footer-grid">
@@ -40,6 +40,20 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
           </div>
           <div>
             <h3>Your canteen</h3>
+            <a
+              href={site.facebookUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Facebook ↗
+            </a>
+            <a
+              href={site.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram ↗
+            </a>
             <a href="/#reviews">Customer reviews</a>
             <a href="/#events">Store updates</a>
             <a href="/#visit">Location & timings</a>
