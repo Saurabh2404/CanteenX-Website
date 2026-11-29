@@ -18,6 +18,7 @@ async function readCatalog() {
   await connectDatabase();
   const records = await Product.find({})
     .select("_id productId name selling mrp image")
+    .batchSize(50)
     .lean()
     .maxTimeMS(8000);
   let popularityAvailable = true;

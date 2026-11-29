@@ -33,6 +33,10 @@ test("catalogue and 24 concurrent image requests share a single read; updated im
       select() {
         return this;
       },
+      batchSize(size) {
+        assert.equal(size, 50);
+        return this;
+      },
       lean() {
         return this;
       },
