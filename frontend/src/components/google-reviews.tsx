@@ -113,9 +113,12 @@ export function GoogleReviewsSection() {
       !data?.reviews.length
     )
       return;
-    const next = x.get() - Math.min(delta, 50) * 0.024;
+    const next = x.get() - Math.min(delta, 50) * 0.018;
     x.set(next <= -width.current ? next + width.current : next);
   });
+  const reviews = [...(data?.reviews || [])].sort(
+    (a, b) => b.rating - a.rating,
+  );
   return (
     <section
       className="section reviews-section"
@@ -158,13 +161,13 @@ export function GoogleReviewsSection() {
           >
             <motion.div className="reviews-track" style={{ x }}>
               <div className="reviews-group" ref={group}>
-                {data.reviews.map((r) => (
+                {reviews.map((r) => (
                   <ReviewCard review={r} key={r.id} />
                 ))}
               </div>
               {!reduced && (
                 <div className="reviews-group" aria-hidden="true" inert>
-                  {data.reviews.map((r) => (
+                  {reviews.map((r) => (
                     <ReviewCard review={r} key={`repeat-${r.id}`} />
                   ))}
                 </div>
