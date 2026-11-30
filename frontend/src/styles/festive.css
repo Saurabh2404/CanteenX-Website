@@ -1639,7 +1639,7 @@ footer {
   }
 }
 
-/* Floating social links stay in a reserved right gutter on phones. */
+/* Floating social links overlay the page without reserving content width. */
 .social-rail {
   position: fixed;
   right: 20px;
@@ -1663,10 +1663,6 @@ footer {
   outline-offset: 4px;
 }
 @media (max-width: 640px) {
-  #main,
-  body footer {
-    margin-right: 46px;
-  }
   .social-rail {
     right: 5px;
     left: auto;
