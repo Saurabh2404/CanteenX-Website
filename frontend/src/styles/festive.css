@@ -1639,7 +1639,7 @@ footer {
   }
 }
 
-/* Restore the floating social links; compact mobile dock keeps tap targets usable. */
+/* Floating social links stay in a reserved right gutter on phones. */
 .social-rail {
   position: fixed;
   right: 20px;
@@ -1663,27 +1663,46 @@ footer {
   outline-offset: 4px;
 }
 @media (max-width: 640px) {
-  body {
-    padding-bottom: 80px;
+  #main,
+  body footer {
+    margin-right: 46px;
   }
   .social-rail {
-    right: auto;
-    left: 50%;
-    bottom: 12px;
-    transform: translateX(-50%);
-    flex-direction: row;
-    gap: 9px;
-    padding: 8px 12px;
-    border: 1px solid #dfddce;
-    border-radius: 40px;
-    background: #fffdf8;
-    box-shadow: 0 5px 22px #203e3124;
+    right: 5px;
+    left: auto;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    transform: none;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
   }
   .social-rail .social-icon {
-    width: 44px;
-    height: 44px;
+    width: 36px;
+    height: 36px;
+  }
+  .social-rail .social-icon svg {
+    width: 19px;
+    height: 19px;
   }
   .social-rail .social-tooltip {
     display: none;
+  }
+}
+@media (max-width: 360px) {
+  .site-header {
+    gap: 6px;
+  }
+  .site-header .brand strong {
+    font-size: 12px;
+  }
+  .header-contact {
+    display: none;
+  }
+  .catalogue .product-grid,
+  .best-sellers .category-grid {
+    grid-template-columns: 1fr;
   }
 }
