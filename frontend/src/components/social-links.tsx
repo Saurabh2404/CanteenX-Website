@@ -67,7 +67,7 @@ export function SocialLinks({
     },
   ];
   return (
-    <aside className="footer-socials" aria-label="Contact and social media">
+    <aside className="social-rail" aria-label="Contact and social media">
       {links.map((link) =>
         link.url ? (
           <a

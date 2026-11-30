@@ -1638,3 +1638,52 @@ footer {
     opacity: 1 !important;
   }
 }
+
+/* Restore the floating social links; compact mobile dock keeps tap targets usable. */
+.social-rail {
+  position: fixed;
+  right: 20px;
+  bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 40;
+}
+.social-rail .social-icon {
+  width: 50px;
+  height: 50px;
+  box-shadow: 0 5px 18px #203e3126;
+}
+.social-rail .social-icon svg {
+  width: 24px;
+  height: 24px;
+}
+.social-rail a:focus-visible {
+  outline: 3px solid #b58b49;
+  outline-offset: 4px;
+}
+@media (max-width: 640px) {
+  body {
+    padding-bottom: 80px;
+  }
+  .social-rail {
+    right: auto;
+    left: 50%;
+    bottom: 12px;
+    transform: translateX(-50%);
+    flex-direction: row;
+    gap: 9px;
+    padding: 8px 12px;
+    border: 1px solid #dfddce;
+    border-radius: 40px;
+    background: #fffdf8;
+    box-shadow: 0 5px 22px #203e3124;
+  }
+  .social-rail .social-icon {
+    width: 44px;
+    height: 44px;
+  }
+  .social-rail .social-tooltip {
+    display: none;
+  }
+}
