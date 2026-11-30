@@ -9,16 +9,12 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
       </a>
       <Header />
       {children}
-      <SocialLinks
-        facebookUrl={site.facebookUrl}
-        instagramUrl={site.instagramUrl}
-      />
       <footer>
         <div className="footer-grid">
           <div>
             <a className="footer-brand" href="/">
               <img
-                src="/canteen-logo-small.webp"
+                src="/artwork/original-logo.png"
                 alt=""
                 width={58}
                 height={58}
@@ -31,6 +27,11 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
             <p>
               Serving Kanti with everyday essentials and value for every family.
             </p>
+            <SocialLinks
+              facebookUrl={site.facebookUrl}
+              instagramUrl={site.instagramUrl}
+              youtubeUrl={site.youtubeUrl}
+            />
           </div>
           <div>
             <h3>Explore</h3>
@@ -55,6 +56,9 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
               Instagram ↗
             </a>
             <a href="/#reviews">Customer reviews</a>
+            <a href={site.youtubeUrl} target="_blank" rel="noopener noreferrer">
+              YouTube ↗
+            </a>
             <a href="/#events">Store updates</a>
             <a href="/#visit">Location & timings</a>
           </div>
@@ -69,6 +73,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
               Chat on WhatsApp ↗
             </a>
             <p>{site.address}</p>
+            <p>{site.hours}</p>
           </div>
         </div>
         <div className="footer-bottom">

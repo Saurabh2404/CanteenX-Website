@@ -7,6 +7,7 @@ import {
 } from "framer-motion";
 import { Pause, Play, Star, ArrowUpRight } from "lucide-react";
 import type { GoogleReview, GoogleReviews } from "@/types/reviews";
+import { site } from "@/config/site";
 function ReviewCard({ review }: { review: GoogleReview }) {
   return (
     <article className="review-card">
@@ -217,14 +218,12 @@ export function GoogleReviewsSection() {
           <p>
             {!data && !failed
               ? "Loading customer reviews…"
-              : data?.status === "ready"
-                ? "No Google reviews are available yet."
-                : "Customer reviews will appear here when our Google listing is connected."}
+              : "Read customer experiences and share your visit on Google Maps."}
           </p>
-          {data?.url && (
+          {(data?.url || site.reviewUrl) && (
             <a
               className="text-link"
-              href={data.url}
+              href={data?.url || site.reviewUrl}
               target="_blank"
               rel="noreferrer"
             >

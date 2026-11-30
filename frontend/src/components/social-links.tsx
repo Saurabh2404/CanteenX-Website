@@ -1,4 +1,10 @@
-import { Facebook, Instagram, Phone, MessageCircle } from "lucide-react";
+import {
+  Facebook,
+  Instagram,
+  Phone,
+  MessageCircle,
+  Youtube,
+} from "lucide-react";
 function profile(value: string | undefined, domain: string) {
   try {
     const u = new URL(value || "");
@@ -13,11 +19,20 @@ function profile(value: string | undefined, domain: string) {
 export function SocialLinks({
   facebookUrl = "",
   instagramUrl = "",
+  youtubeUrl = "",
 }: {
   facebookUrl?: string;
   instagramUrl?: string;
+  youtubeUrl?: string;
 }) {
   const links = [
+    {
+      name: "YouTube",
+      label: "Visit our YouTube channel",
+      url: profile(youtubeUrl, "youtube.com"),
+      icon: <Youtube size={24} />,
+      className: "social-youtube",
+    },
     {
       name: "Facebook",
       label: "Visit our Facebook page",
@@ -53,7 +68,7 @@ export function SocialLinks({
     },
   ];
   return (
-    <aside className="social-rail" aria-label="Contact and social media">
+    <aside className="footer-socials" aria-label="Contact and social media">
       {links.map((link) =>
         link.url ? (
           <a

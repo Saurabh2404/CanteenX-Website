@@ -1,3 +1,4 @@
+import { CategoryArtwork } from "@/components/category-artwork";
 import { StructuredData } from "@/components/page-seo";
 import Head from "next/head";
 import { GoogleReviewsSection } from "@/components/google-reviews";
@@ -26,9 +27,9 @@ const faqs = [
       "The catalogue reads current POS selling prices and MRPs and refreshes every minute. Prices and availability may change; please confirm at the canteen.",
   },
   {
-    question: "Where can I find the latest opening hours?",
+    question: "What are the canteen opening hours?",
     answer:
-      "Confirmed timings and holiday announcements will appear in the visitor information section.",
+      "We are open every day from 10:00 AM to 8:30 PM. Contact the canteen for any holiday changes.",
   },
 ];
 type HomeProps = {
@@ -50,7 +51,6 @@ export const getStaticProps: GetStaticProps<HomeProps> = async () => ({
 });
 export default function Home({
   heroImage,
-  categoryProducts,
   bestSellers,
   unavailable = false,
 }: HomeProps) {
@@ -85,10 +85,27 @@ export default function Home({
           logo: `${site.url}/canteen-logo.png`,
           image: `${site.url}/canteen-logo.png`,
           hasMap: site.mapsUrl,
+          sameAs: [site.facebookUrl, site.instagramUrl, site.youtubeUrl],
+          openingHoursSpecification: [
+            {
+              "@type": "OpeningHoursSpecification",
+              dayOfWeek: [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday",
+              ],
+              opens: "10:00",
+              closes: "20:30",
+            },
+          ],
           address: {
             "@type": "PostalAddress",
             streetAddress:
-              "Ground Floor, SS-Complex, Station Road, opposite Block Gate",
+              "Ground Floor, S.S Complex, Station Road Kanti, Near Kanti Block",
             addressLocality: "Kanti, Muzaffarpur",
             addressRegion: "Bihar",
             postalCode: "843109",
@@ -105,27 +122,23 @@ export default function Home({
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow">ARDH SAINIK CANTEEN · KANTI</p>
-          <p className="hero-hindi" lang="hi">
-            अर्ध सैनिक कैंटीन
-          </p>
           <h1>
             Ardh Sainik Canteen Kanti.
-            <br />
             <em>
               Everyday essentials.
-              <br />
-              More value for every family.
+              <br />A little more joy.
             </em>
           </h1>
+          <p className="hero-tagline" lang="hi">
+            घर की हर ज़रूरत, अपनों की अपनी दुकान।
+          </p>
           <p>
-            Ardh Sainik Canteen Kanti is your local grocery and discount store
-            for everyday essentials. Visit our canteen in Kanti at Ground Floor,
-            SS-Complex, Station Road, opposite Block Gate, Muzaffarpur, Bihar.
-            Explore our products and savings before you visit.
+            Groceries, household essentials and everyday savings, right here on
+            Station Road. Explore online, then visit your local canteen.
           </p>
           <div className="actions">
             <Link className="button" href="/products">
-              Explore products & savings <ArrowUpRight size={19} />
+              Explore products <ArrowUpRight size={19} />
             </Link>
             <a className="text-link" href="#visit">
               Plan your visit <ArrowRight size={17} />
@@ -145,21 +158,19 @@ export default function Home({
             EVERYDAY ESSENTIALS · EXTRAORDINARY VALUE
           </span>
           <div className="inventory-hero">
-            {heroImage ? (
-              <img
-                src={heroImage.url}
-                width={heroImage.width}
-                height={heroImage.height}
-                alt={
-                  heroImage.alt ||
-                  "Groceries, personal care and household essentials at Ardh Sainik Canteen Kanti"
-                }
-                fetchPriority="high"
-                decoding="async"
-              />
-            ) : (
-              <p>Explore everyday essentials from our canteen.</p>
-            )}
+            <img
+              src="/artwork/hero-1672.webp"
+              srcSet="/artwork/hero-640.webp 640w, /artwork/hero-1200.webp 1200w, /artwork/hero-1672.webp 1672w"
+              sizes="(max-width: 800px) 90vw, 52vw"
+              width={1672}
+              height={941}
+              alt={
+                heroImage?.alt ||
+                "Festive display of grocery brands, personal care and household appliances at Ardh Sainik Canteen Kanti"
+              }
+              fetchPriority="high"
+              decoding="async"
+            />
           </div>
           <div className="photo-card">
             <ShoppingBasket />
@@ -195,8 +206,8 @@ export default function Home({
         </div>
         <p className="section-description">
           From the kitchen cupboard to your daily care routine, explore
-          essentials for every corner of your home. These previews use distinct
-          product photos maintained in our canteen inventory.
+          essentials for every corner of your home. Find your family’s
+          favourites and discover something useful for every day.
         </p>
         <div className="category-grid">
           {categories.map((c, i) => (
@@ -210,21 +221,7 @@ export default function Home({
                 className={`category-image category-preview category-tone-${c.tone}`}
               >
                 <span className="category-number">0{i + 1}</span>
-                <div className="category-packshots category-packshots-expanded">
-                  {categoryProducts
-                    .filter((p) => p.category === c.slug)
-                    .map((product) => (
-                      <img
-                        key={product.slug}
-                        src={product.image}
-                        alt={product.name}
-                        loading="lazy"
-                        width={160}
-                        height={160}
-                        decoding="async"
-                      />
-                    ))}
-                </div>
+                <CategoryArtwork slug={c.slug} name={c.name} />
               </div>
               <div className="category-title">
                 <div>
@@ -358,20 +355,19 @@ export default function Home({
             <MapPin />
             <span>
               <strong>Find us</strong>
-              <p>
-                {site.address ||
-                  "Our exact address and directions will be added before launch."}
-              </p>
-              {site.mapsUrl && <a href={site.mapsUrl}>Get directions ↗</a>}
+              <p>{site.address}</p>
+              <p className="plus-code">Plus Code: {site.plusCode}</p>
+              <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer">
+                Get directions ↗
+              </a>
             </span>
           </div>
           <div>
             <Clock3 />
             <span>
               <strong>Opening hours</strong>
-              <p>
-                {site.hours || "Store timings will be confirmed before launch."}
-              </p>
+              <p>{site.hours}</p>
+              <p lang="hi">हर दिन सुबह 10 बजे से रात 8:30 बजे तक</p>
             </span>
           </div>
           <div>

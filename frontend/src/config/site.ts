@@ -9,13 +9,15 @@ export const site = {
     process.env.NEXT_PUBLIC_SITE_INDEXABLE === "true" &&
     (!process.env.VERCEL_ENV || process.env.VERCEL_ENV === "production"),
   address:
-    "Ground Floor, SS-Complex, Station Road, opposite Block Gate, Kanti, Muzaffarpur, Bihar 843109",
+    "Ardh Sainik Canteen, Ground Floor, S.S Complex, Station Road Kanti, Near Kanti Block, Kanti, Muzaffarpur, Bihar",
   phone: "+91 73559 73262",
-  mapsUrl: "https://www.google.com/maps?cid=1937612327649874251",
+  mapsUrl: "https://maps.app.goo.gl/cGaMeUKuYxuXZrW26",
   reviewUrl: "https://www.google.com/maps?cid=1937612327649874251",
-  hours: "",
+  hours: "Every day, 10:00 AM–8:30 PM",
+  plusCode: "673R+5C Kanti Khurd, Bihar",
   facebookUrl: "https://www.facebook.com/profile.php?id=61593315582446",
   instagramUrl: "https://www.instagram.com/ardhsainikcanteenkanti/",
+  youtubeUrl: "https://www.youtube.com/@ardhsainikcanteenkanti",
 };
 export const categories = [
   {
