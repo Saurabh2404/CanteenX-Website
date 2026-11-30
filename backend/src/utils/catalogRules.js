@@ -1,4 +1,15 @@
 export function classifyProduct(name) {
+  // Website presentation only: never writes POS category or inventory records.
+  if (
+    /pampers?|mamy.?poko|johnson|himalaya.*baby|dhoop|agarbatti|incense/i.test(
+      name,
+    )
+  )
+    return "daily-items";
+  if (/denver|clinic\s*plus/i.test(name)) return "personal-care";
+  if (/\bexo\b|\bpril\b|pitambari|sponge/i.test(name)) return "cleaning";
+  if (/saffola|\bengine\b.*oil/i.test(name)) return "cooking-foods";
+  if (/kismis|\bkaju\b/i.test(name)) return "food";
   // Resolve laundry bars before the general personal-care soap rule.
   if (/surf excel|detergent|ariel|tide|\brin\b|\bvim\b/i.test(name))
     return "cleaning";
@@ -34,7 +45,7 @@ export function classifyProduct(name) {
   )
     return "food";
   if (
-    /cooktop|mixer|grinder|utensil|milton|bottle|lunch|steel|foil|cooker|pan\b|tawa|kadai|spoon|plate|glass|flask|container|tiffin/i.test(
+    /cooktop|mixer|grinder|utensil|\bmilton\b|bottle|lunch|steel|foil|cooker|pan\b|tawa|kadai|spoon|plate|glass|flask|container|tiffin/i.test(
       name,
     )
   )

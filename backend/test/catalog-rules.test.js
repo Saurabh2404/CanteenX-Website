@@ -46,3 +46,18 @@ test("preview categories distinguish laundry and skin care from food", () => {
   assert.equal(classifyProduct("Pansari Sooji 500gm"), "cooking-foods");
   assert.equal(classifyProduct("Junto Mixer Grinder"), "cooking-items");
 });
+
+test("storefront taxonomy keeps family care coherent and excludes fragrance from cookware", () => {
+  for (const [name, category] of [
+    ["Denver Hamilton", "personal-care"],
+    ["Clinic Plus Strong & Long Pouch 6ml", "personal-care"],
+    ["EXO 2 In 1 Steel Sponge", "cleaning"],
+    ["Saffola Active 840gm", "cooking-foods"],
+    ["Khushi Kaju 250gm", "food"],
+    ["Pampers All Size", "daily-items"],
+    ["Johnsons Baby Shampoo 200ml", "daily-items"],
+    ["Zed Black Dhoop Zipper", "daily-items"],
+    ["Milton Electric Kettle 1.5Ltr", "cooking-items"],
+  ])
+    assert.equal(classifyProduct(name), category, name);
+});
