@@ -1,0 +1,2058 @@
+{
+  "stage": "local-redesign-awaiting-deployment-approval",
+  "heroReference": "/Volumes/D/ai-video/generated_images/exec-d026e251-acab-48c0-aa22-6f58a7067e27.png",
+  "logo": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/logo.png",
+  "categories": {
+    "cooking-foods": {
+      "route": "/products/category/cooking-foods",
+      "sources": [
+        {
+          "productId": 928,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_928_Pansari-Atta-5Kg.webp",
+          "sha256": "505376a52bd1c8f1c89df286bddadf2b78dd98c8c7fb8bb788a655e7c036bdbd",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 140,
+            "top": 205,
+            "width": 241,
+            "height": 400
+          },
+          "cutoutBounds": {
+            "left": 60,
+            "top": 22,
+            "width": 108,
+            "height": 179
+          }
+        },
+        {
+          "productId": 22,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_22_Zeeba-Delight-1Kg.webp",
+          "sha256": "bc2390e41f8091d325eaf0399bc80449cfd1dee5346f09b8c26c6d49a8347dab",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 490,
+            "top": 186,
+            "width": 270,
+            "height": 419
+          },
+          "cutoutBounds": {
+            "left": 8,
+            "top": 8,
+            "width": 249,
+            "height": 386
+          }
+        },
+        {
+          "productId": 1414,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1414_Zeeba-Classic-Basmati-Rice-5Kg.webp",
+          "sha256": "4be6f01efb8cd6da247f5ed5b17d193b3af8efbe492103bcacb7b0b1dae01965",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 862,
+            "top": 150,
+            "width": 256,
+            "height": 455
+          },
+          "crop": [
+            0.235,
+            0.115,
+            0.56,
+            0.79
+          ],
+          "cutoutBounds": {
+            "left": 1,
+            "top": 0,
+            "width": 169,
+            "height": 300
+          }
+        },
+        {
+          "productId": 600,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_600_Zeeba-Rozana-Rice-1Kg.webp",
+          "sha256": "87cef40ac5b53ba50a9f5ad72160a4d3af7a30937059e770c724da7f7c0b1d0d",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1220,
+            "top": 203,
+            "width": 260,
+            "height": 402
+          },
+          "cutoutBounds": {
+            "left": 20,
+            "top": 28,
+            "width": 214,
+            "height": 331
+          }
+        },
+        {
+          "productId": 926,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_926_Pansari-Mustard-Oil-1Ltr-Pouch.webp",
+          "sha256": "c6801061839c2e128bff8749507549497868a1039e34adf86fe454afd021ffc4",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 80,
+            "top": 764,
+            "width": 260,
+            "height": 276
+          },
+          "cutoutBounds": {
+            "left": 0,
+            "top": 33,
+            "width": 323,
+            "height": 343
+          }
+        },
+        {
+          "productId": 521,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_521_Nature-Fresh-Soya-Refine-Pouch-910gm.webp",
+          "sha256": "9dd4762c6fe241925ff9491c3b243072a65c5f4d231cdebd1f03370611c1594c",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1283,
+            "top": 700,
+            "width": 215,
+            "height": 345
+          },
+          "cutoutBounds": {
+            "left": 62,
+            "top": 31,
+            "width": 101,
+            "height": 162
+          }
+        },
+        {
+          "productId": 5,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_5_Masoor-Dal-1Kg.webp",
+          "sha256": "f304356de3b59ef8bae3d47e3258244c31e0bf22a4bf620e09168e61f7d2816d",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 406,
+            "top": 825,
+            "width": 268,
+            "height": 230
+          },
+          "cutoutBounds": {
+            "left": 8,
+            "top": 35,
+            "width": 385,
+            "height": 331
+          }
+        },
+        {
+          "productId": 3,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_3_Arhar-Dal-1Kg.webp",
+          "sha256": "4eaa6c9b441c0f38b0c42e7c175d3bc33e196953522c4b500726c4fe92dd32c5",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 750,
+            "top": 825,
+            "width": 300,
+            "height": 230
+          },
+          "cutoutBounds": {
+            "left": 38,
+            "top": 72,
+            "width": 310,
+            "height": 238
+          }
+        },
+        {
+          "productId": 1,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1_Sugar-Double-Filter-1Kg.webp",
+          "sha256": "823804c18ed61cd202205c0e36f55b5c81f82a0ca8783b482a97cb110cf22b9d",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1045,
+            "top": 801,
+            "width": 230,
+            "height": 249
+          },
+          "cutoutBounds": {
+            "left": 80,
+            "top": 74,
+            "width": 192,
+            "height": 208
+          }
+        }
+      ],
+      "master": "masters/cooking-foods-label-preserved.png",
+      "delivery": "/artwork/cooking-foods-800.webp",
+      "status": "local-original-label-composite",
+      "referenceBoard": "references/cooking-foods-final-sources.png",
+      "variants": [
+        {
+          "width": 480,
+          "url": "/artwork/cooking-foods-480.webp"
+        },
+        {
+          "width": 800,
+          "url": "/artwork/cooking-foods-800.webp"
+        },
+        {
+          "width": 1200,
+          "url": "/artwork/cooking-foods-1200.webp"
+        },
+        {
+          "width": 1600,
+          "url": "/artwork/cooking-foods-1600.webp"
+        }
+      ],
+      "width": 1600,
+      "height": 1200,
+      "packagingQA": "Product faces are original source pixels; source resolution and source labelling limitations remain. No AI-generated packaging used.",
+      "set": "sets/cooking-foods.png"
+    },
+    "personal-care": {
+      "route": "/products/category/personal-care",
+      "sources": [
+        {
+          "productId": 495,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_495_Garnier-Vitamin-C-FaceWash-150g.webp",
+          "sha256": "8b4313fe3576baac54f4ee19634a7ef1e05525fc71be1617dd0911f6c2258aa8",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 525,
+            "top": 310,
+            "width": 171,
+            "height": 355
+          },
+          "silhouette": [
+            [
+              0.267,
+              0.018
+            ],
+            [
+              0.729,
+              0.018
+            ],
+            [
+              0.725,
+              0.08
+            ],
+            [
+              0.65,
+              0.82
+            ],
+            [
+              0.64,
+              0.99
+            ],
+            [
+              0.36,
+              0.99
+            ],
+            [
+              0.35,
+              0.82
+            ],
+            [
+              0.28,
+              0.08
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 60,
+            "top": 4,
+            "width": 106,
+            "height": 220
+          }
+        },
+        {
+          "productId": 1289,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1289_Ponds-Detox-Facewash-50gm.webp",
+          "sha256": "471a3f526dd4508c3005a76ecbe278e10be424ef13b188b536b3974e133f8521",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 800,
+            "top": 295,
+            "width": 120,
+            "height": 370
+          },
+          "silhouette": [
+            [
+              0.34,
+              0.002
+            ],
+            [
+              0.66,
+              0.002
+            ],
+            [
+              0.655,
+              0.15
+            ],
+            [
+              0.627,
+              0.87
+            ],
+            [
+              0.625,
+              0.97
+            ],
+            [
+              0.6,
+              0.99
+            ],
+            [
+              0.39,
+              0.99
+            ],
+            [
+              0.385,
+              0.97
+            ],
+            [
+              0.38,
+              0.87
+            ],
+            [
+              0.345,
+              0.15
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 136,
+            "top": 0,
+            "width": 129,
+            "height": 397
+          }
+        },
+        {
+          "productId": 690,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_690_Mamaearth-Rice-Dewy-Facewash-100ml.webp",
+          "sha256": "b28d043f6637b854bb716274a99d7cfb082063817740bd82251f15cacd584d22",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1044,
+            "top": 325,
+            "width": 133,
+            "height": 340
+          },
+          "silhouette": [
+            [
+              0.357,
+              0.168
+            ],
+            [
+              0.618,
+              0.168
+            ],
+            [
+              0.616,
+              0.22
+            ],
+            [
+              0.587,
+              0.735
+            ],
+            [
+              0.587,
+              0.85
+            ],
+            [
+              0.395,
+              0.85
+            ],
+            [
+              0.388,
+              0.735
+            ],
+            [
+              0.36,
+              0.22
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 142,
+            "top": 67,
+            "width": 107,
+            "height": 274
+          }
+        },
+        {
+          "productId": 314,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_314_Dettol-Soap-Original-42gm.webp",
+          "sha256": "eed10f9ceb322d958f8e6fe9d54279e1d3249d174ec8e16fbc1fff7407d22fbd",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 430,
+            "top": 875,
+            "width": 260,
+            "height": 165
+          },
+          "silhouette": [
+            [
+              0.027,
+              0.2
+            ],
+            [
+              0.98,
+              0.2
+            ],
+            [
+              0.99,
+              0.23
+            ],
+            [
+              0.99,
+              0.78
+            ],
+            [
+              0.96,
+              0.815
+            ],
+            [
+              0.03,
+              0.815
+            ],
+            [
+              0.02,
+              0.78
+            ],
+            [
+              0.02,
+              0.23
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 7,
+            "top": 75,
+            "width": 366,
+            "height": 232
+          }
+        },
+        {
+          "productId": 310,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_310_CInthol-Cool-Soap-38gm.webp",
+          "sha256": "4c8bfd8e196af9c6719dd4683cd821e34209b1402c265fb6fcd4ee3c4483b110",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 760,
+            "top": 907,
+            "width": 280,
+            "height": 163
+          },
+          "cutoutBounds": {
+            "left": 10,
+            "top": 3,
+            "width": 385,
+            "height": 224
+          }
+        },
+        {
+          "productId": 1260,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1260_Sensodyne-Fresh-Gel.webp",
+          "sha256": "7c9bc6237b4238cec42d7ea35a286e97164db2f69305cf8800d3e3dd1f9bdab8",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1097,
+            "top": 965,
+            "width": 287,
+            "height": 165
+          },
+          "silhouette": [
+            [
+              0.048,
+              0.55
+            ],
+            [
+              0.055,
+              0.385
+            ],
+            [
+              0.18,
+              0.355
+            ],
+            [
+              0.93,
+              0.237
+            ],
+            [
+              0.95,
+              0.53
+            ],
+            [
+              0.96,
+              0.55
+            ],
+            [
+              0.96,
+              0.76
+            ],
+            [
+              0.045,
+              0.76
+            ],
+            [
+              0.045,
+              0.55
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 18,
+            "top": 94,
+            "width": 367,
+            "height": 211
+          }
+        },
+        {
+          "productId": 1403,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1403_Vaseline-Deep-Moisture-600ml.webp",
+          "sha256": "9ed1273ab7d496e323b47903ce276e869bb78aeee3f806615f0d660072830b6f",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 188,
+            "top": 460,
+            "width": 164,
+            "height": 460
+          },
+          "cutoutBounds": {
+            "left": 133,
+            "top": 11,
+            "width": 135,
+            "height": 378
+          }
+        },
+        {
+          "productId": 1375,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1375_Boro-Plus-Body-Lotion-600ml.webp",
+          "sha256": "7bdb73c41bccb4ad5a15f6cce810b860b013a0a8f9db5a4ccd66e5e4ca65d57f",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1299,
+            "top": 485,
+            "width": 183,
+            "height": 445
+          },
+          "cutoutBounds": {
+            "left": 56,
+            "top": 0,
+            "width": 98,
+            "height": 238
+          }
+        }
+      ],
+      "master": "masters/personal-care-label-preserved.png",
+      "delivery": "/artwork/personal-care-800.webp",
+      "status": "local-original-label-composite",
+      "referenceBoard": "references/personal-care-final-sources.png",
+      "variants": [
+        {
+          "width": 480,
+          "url": "/artwork/personal-care-480.webp"
+        },
+        {
+          "width": 800,
+          "url": "/artwork/personal-care-800.webp"
+        },
+        {
+          "width": 1200,
+          "url": "/artwork/personal-care-1200.webp"
+        },
+        {
+          "width": 1600,
+          "url": "/artwork/personal-care-1600.webp"
+        }
+      ],
+      "width": 1600,
+      "height": 1200,
+      "packagingQA": "Product faces are original source pixels; source resolution and source labelling limitations remain. No AI-generated packaging used.",
+      "set": "sets/personal-care.png"
+    },
+    "cooking-items": {
+      "route": "/products/category/cooking-items",
+      "sources": [
+        {
+          "productId": 1486,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1486_Crystal-Induction-Cooktop-Grand-2000w.webp",
+          "sha256": "27ff40a9e90458e29bb6a6998f87b9d68b976721a9a21f2e6ce647d21ca824f3",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 136,
+            "top": 660,
+            "width": 509,
+            "height": 390
+          },
+          "cutoutBounds": {
+            "left": 1,
+            "top": 52,
+            "width": 399,
+            "height": 306
+          }
+        },
+        {
+          "productId": 1340,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1340_Junto-CookTop-Two-Burner-Black-CS7002.webp",
+          "sha256": "536e4e3cac88ee579f5bfff4a0b73e02c2a15495dc2e05c183bc1dd893e82d7a",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 110,
+            "top": 274,
+            "width": 760,
+            "height": 281
+          },
+          "cutoutBounds": {
+            "left": 12,
+            "top": 84,
+            "width": 227,
+            "height": 84
+          }
+        },
+        {
+          "productId": 1339,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1339_Junto-Mixer-Grinder-750-Watt-AP0311.webp",
+          "sha256": "410e2e2a3af20c1e741df6749593f0c068c2e356e27b5971a05d848cb64ba77e",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 913,
+            "top": 177,
+            "width": 475,
+            "height": 423
+          },
+          "silhouetteParts": [
+            [
+              [
+                0.48,
+                0.115
+              ],
+              [
+                0.59,
+                0.1
+              ],
+              [
+                0.66,
+                0.14
+              ],
+              [
+                0.68,
+                0.24
+              ],
+              [
+                0.73,
+                0.275
+              ],
+              [
+                0.735,
+                0.35
+              ],
+              [
+                0.7,
+                0.39
+              ],
+              [
+                0.665,
+                0.4
+              ],
+              [
+                0.67,
+                0.45
+              ],
+              [
+                0.72,
+                0.55
+              ],
+              [
+                0.73,
+                0.77
+              ],
+              [
+                0.7,
+                0.82
+              ],
+              [
+                0.47,
+                0.83
+              ],
+              [
+                0.39,
+                0.78
+              ],
+              [
+                0.39,
+                0.7
+              ],
+              [
+                0.43,
+                0.55
+              ],
+              [
+                0.48,
+                0.45
+              ],
+              [
+                0.49,
+                0.41
+              ],
+              [
+                0.475,
+                0.24
+              ],
+              [
+                0.44,
+                0.2
+              ]
+            ],
+            [
+              [
+                0.105,
+                0.51
+              ],
+              [
+                0.225,
+                0.49
+              ],
+              [
+                0.32,
+                0.51
+              ],
+              [
+                0.365,
+                0.55
+              ],
+              [
+                0.365,
+                0.62
+              ],
+              [
+                0.333,
+                0.79
+              ],
+              [
+                0.185,
+                0.81
+              ],
+              [
+                0.14,
+                0.76
+              ],
+              [
+                0.11,
+                0.57
+              ]
+            ],
+            [
+              [
+                0.745,
+                0.636
+              ],
+              [
+                0.83,
+                0.618
+              ],
+              [
+                0.923,
+                0.64
+              ],
+              [
+                0.92,
+                0.71
+              ],
+              [
+                0.9,
+                0.827
+              ],
+              [
+                0.8,
+                0.827
+              ],
+              [
+                0.765,
+                0.79
+              ]
+            ]
+          ],
+          "silhouette": [
+            [
+              0.48,
+              0.115
+            ],
+            [
+              0.59,
+              0.1
+            ],
+            [
+              0.66,
+              0.14
+            ],
+            [
+              0.68,
+              0.24
+            ],
+            [
+              0.73,
+              0.275
+            ],
+            [
+              0.735,
+              0.35
+            ],
+            [
+              0.7,
+              0.39
+            ],
+            [
+              0.665,
+              0.4
+            ],
+            [
+              0.67,
+              0.45
+            ],
+            [
+              0.72,
+              0.55
+            ],
+            [
+              0.73,
+              0.77
+            ],
+            [
+              0.7,
+              0.82
+            ],
+            [
+              0.47,
+              0.83
+            ],
+            [
+              0.39,
+              0.78
+            ],
+            [
+              0.39,
+              0.7
+            ],
+            [
+              0.43,
+              0.55
+            ],
+            [
+              0.48,
+              0.45
+            ],
+            [
+              0.49,
+              0.41
+            ],
+            [
+              0.475,
+              0.24
+            ],
+            [
+              0.44,
+              0.2
+            ],
+            [
+              0.105,
+              0.51
+            ],
+            [
+              0.225,
+              0.49
+            ],
+            [
+              0.32,
+              0.51
+            ],
+            [
+              0.365,
+              0.55
+            ],
+            [
+              0.365,
+              0.62
+            ],
+            [
+              0.333,
+              0.79
+            ],
+            [
+              0.185,
+              0.81
+            ],
+            [
+              0.14,
+              0.76
+            ],
+            [
+              0.11,
+              0.57
+            ],
+            [
+              0.745,
+              0.636
+            ],
+            [
+              0.83,
+              0.618
+            ],
+            [
+              0.923,
+              0.64
+            ],
+            [
+              0.92,
+              0.71
+            ],
+            [
+              0.9,
+              0.827
+            ],
+            [
+              0.8,
+              0.827
+            ],
+            [
+              0.765,
+              0.79
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 42,
+            "top": 40,
+            "width": 329,
+            "height": 293
+          }
+        },
+        {
+          "productId": 782,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_782_Milton-Copper-Bottle-1Ltr.webp",
+          "sha256": "397a4ba69b18bd41608e2702706b3ee3e4cfae08997875283293e4d3b55b7e93",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1376,
+            "top": 660,
+            "width": 109,
+            "height": 400
+          },
+          "cutoutBounds": {
+            "left": 77,
+            "top": 1,
+            "width": 87,
+            "height": 320
+          }
+        },
+        {
+          "productId": 862,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_862_Milton-Electric-Kettle-1.5Ltr.webp",
+          "sha256": "4522c9e92e510f6b7f70be81093c511493518b560f485ee4f64fa6b4a7da2d9e",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 781,
+            "top": 650,
+            "width": 399,
+            "height": 420
+          },
+          "holePolygon": [
+            [
+              0.718,
+              0.27
+            ],
+            [
+              0.8,
+              0.27
+            ],
+            [
+              0.87,
+              0.285
+            ],
+            [
+              0.889,
+              0.32
+            ],
+            [
+              0.884,
+              0.41
+            ],
+            [
+              0.86,
+              0.5
+            ],
+            [
+              0.826,
+              0.55
+            ],
+            [
+              0.79,
+              0.59
+            ],
+            [
+              0.767,
+              0.612
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 0,
+            "top": 17,
+            "width": 241,
+            "height": 254
+          }
+        }
+      ],
+      "master": "masters/cooking-items-label-preserved.png",
+      "delivery": "/artwork/cooking-items-800.webp",
+      "status": "local-original-label-composite",
+      "referenceBoard": "references/cooking-items-final-sources.png",
+      "variants": [
+        {
+          "width": 480,
+          "url": "/artwork/cooking-items-480.webp"
+        },
+        {
+          "width": 800,
+          "url": "/artwork/cooking-items-800.webp"
+        },
+        {
+          "width": 1200,
+          "url": "/artwork/cooking-items-1200.webp"
+        },
+        {
+          "width": 1600,
+          "url": "/artwork/cooking-items-1600.webp"
+        }
+      ],
+      "width": 1600,
+      "height": 1200,
+      "packagingQA": "Product faces are original source pixels; source resolution and source labelling limitations remain. No AI-generated packaging used.",
+      "set": "sets/cooking-items.png"
+    },
+    "food": {
+      "route": "/products/category/food",
+      "sources": [
+        {
+          "productId": 1475,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1475_Haldiram-Bhujiawala-Namkeen-400g.webp",
+          "sha256": "2b12dda18ad1bcbfe04a67d5de181be9fc27a1f00fd1e681f08e19e8487661fa",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 124,
+            "top": 85,
+            "width": 293,
+            "height": 400
+          },
+          "cutoutBounds": {
+            "left": 67,
+            "top": 25,
+            "width": 228,
+            "height": 311
+          }
+        },
+        {
+          "productId": 1174,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1174_Haldiram-Aloo-Bhujia-1kg.webp",
+          "sha256": "a1817d3b298081f5fcc6939b0cd337dea055e61eec604352835892d77b588e79",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 543,
+            "top": 90,
+            "width": 315,
+            "height": 390
+          },
+          "cutoutBounds": {
+            "left": 82,
+            "top": 42,
+            "width": 259,
+            "height": 321
+          }
+        },
+        {
+          "productId": 532,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_532_Bikano-Bikaneri-Bhujia-400-Gm.webp",
+          "sha256": "c24c6d1a804d2bf931c1a6ccf482cc9555018ff97438aa81c0d31545cbaae73e",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1026,
+            "top": 85,
+            "width": 288,
+            "height": 395
+          },
+          "cutoutBounds": {
+            "left": 51,
+            "top": 10,
+            "width": 241,
+            "height": 330
+          }
+        },
+        {
+          "productId": 76,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_76_Unibic-ChocoChip.webp",
+          "crop": [
+            0.03,
+            0.27,
+            0.94,
+            0.47
+          ],
+          "sha256": "759e07a8b0503d0eb144d4ce6b5e79fd3c4ec69f9e7133b188ecd0925391bf4f",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 415,
+            "top": 747,
+            "width": 370,
+            "height": 183
+          },
+          "cutoutBounds": {
+            "left": 1,
+            "top": 2,
+            "width": 307,
+            "height": 152
+          }
+        },
+        {
+          "productId": 1127,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1127_Unibic-Pista-Badam.webp",
+          "crop": [
+            0.02,
+            0.23,
+            0.96,
+            0.53
+          ],
+          "sha256": "b3a266dde64456c3afe944cb8da726c089bb808f46555efa8f4dd53aa11b94bf",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 857,
+            "top": 795,
+            "width": 366,
+            "height": 205
+          },
+          "alphaPolygon": [
+            [
+              0.01,
+              0.03
+            ],
+            [
+              0.18,
+              0.1
+            ],
+            [
+              0.4,
+              0.15
+            ],
+            [
+              0.6,
+              0.15
+            ],
+            [
+              0.82,
+              0.09
+            ],
+            [
+              0.99,
+              0.02
+            ],
+            [
+              0.99,
+              0.98
+            ],
+            [
+              0.83,
+              0.93
+            ],
+            [
+              0.6,
+              0.88
+            ],
+            [
+              0.35,
+              0.89
+            ],
+            [
+              0.16,
+              0.95
+            ],
+            [
+              0.01,
+              0.98
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 3,
+            "top": 0,
+            "width": 378,
+            "height": 212
+          }
+        },
+        {
+          "productId": 63,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_63_PARLE-G-Gold-1Kg.webp",
+          "crop": [
+            0.01,
+            0,
+            0.98,
+            0.76
+          ],
+          "sha256": "f31957fb5c810e75177e2bab42b2b3b1bd713044f97d33473b9b15a283430a84",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 90,
+            "top": 745,
+            "width": 280,
+            "height": 225
+          },
+          "cutoutBounds": {
+            "left": 15,
+            "top": 11,
+            "width": 194,
+            "height": 156
+          }
+        },
+        {
+          "productId": 1036,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1036_Britannia-Gobbles-Choco-Chill.webp",
+          "sha256": "3568276224f48b9a1060fdbe9f9e421f473835dff40390c805b74353b74efa3f",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 525,
+            "top": 968,
+            "width": 330,
+            "height": 132
+          },
+          "cutoutBounds": {
+            "left": 22,
+            "top": 134,
+            "width": 357,
+            "height": 143
+          }
+        },
+        {
+          "productId": 49,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_49_Khushi-Kaju-250gm.webp",
+          "sha256": "a026739fe933c4ff60fca28774a34db9a8e30b538aa173f50827ae993cc1fdd3",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1273,
+            "top": 745,
+            "width": 194,
+            "height": 255
+          },
+          "cutoutBounds": {
+            "left": 18,
+            "top": 8,
+            "width": 264,
+            "height": 347
+          }
+        }
+      ],
+      "master": "masters/food-label-preserved.png",
+      "set": "sets/food.png",
+      "variants": [
+        {
+          "width": 480,
+          "url": "/artwork/food-480.webp"
+        },
+        {
+          "width": 800,
+          "url": "/artwork/food-800.webp"
+        },
+        {
+          "width": 1200,
+          "url": "/artwork/food-1200.webp"
+        },
+        {
+          "width": 1600,
+          "url": "/artwork/food-1600.webp"
+        }
+      ],
+      "width": 1600,
+      "height": 1200,
+      "status": "local-original-label-composite",
+      "packagingQA": "Product faces are original source pixels; source resolution and source labelling limitations remain. No AI-generated packaging used.",
+      "referenceBoard": "references/food-final-sources.png",
+      "delivery": "/artwork/food-800.webp"
+    },
+    "beverages": {
+      "route": "/products/category/beverages",
+      "sources": [
+        {
+          "productId": 200,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_200_Real-Gold-Select-250gm.webp",
+          "cutoutBounds": {
+            "left": 19,
+            "top": 0,
+            "width": 245,
+            "height": 380
+          },
+          "sha256": "5333a00d283ca5e84502d910ceec9ae68fd772f629a5908e307a7f265afef2f2",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 90,
+            "top": 340,
+            "width": 200,
+            "height": 310
+          }
+        },
+        {
+          "productId": 195,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_195_Pansari-Chai-Elaichi-250gm.webp",
+          "sha256": "399ceb5848fcc56d14dfca624213c79dbada1c6898422ee9a7f5f8e6c25835d3",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 385,
+            "top": 373,
+            "width": 210,
+            "height": 277
+          },
+          "cutoutBounds": {
+            "left": 103,
+            "top": 68,
+            "width": 205,
+            "height": 270
+          }
+        },
+        {
+          "productId": 196,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_196_Pansari-Chai-Premium-250gm.webp",
+          "sha256": "490ffd855983772e3f5707da453aed904abd34d6135e06d58e3f3eb921ba4ccf",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 695,
+            "top": 305,
+            "width": 191,
+            "height": 345
+          },
+          "cutoutBounds": {
+            "left": 100,
+            "top": 23,
+            "width": 194,
+            "height": 350
+          }
+        },
+        {
+          "productId": 206,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_206_Tata-Tea-Gold-500gm.webp",
+          "sha256": "6f39a0d9ad9a0be809e1fff9925824e0a6fd2aeb9abee80625ccf22576c06b7e",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1013,
+            "top": 300,
+            "width": 154,
+            "height": 350
+          },
+          "cutoutBounds": {
+            "left": 117,
+            "top": 13,
+            "width": 165,
+            "height": 375
+          }
+        },
+        {
+          "productId": 199,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_199_Real-Gold-Classic-250gm.webp",
+          "sha256": "37cfe504bff0a09d2227fde35eda05e0565f4456ed485a1e2a6b25261c582f74",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1287,
+            "top": 305,
+            "width": 207,
+            "height": 345
+          },
+          "cutoutBounds": {
+            "left": 28,
+            "top": 0,
+            "width": 228,
+            "height": 380
+          }
+        },
+        {
+          "productId": 274,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_274_Bru-Coffee.webp",
+          "sha256": "bc8e684d7b3570811c3b10c83c46fa4c201ef955fe8a99d3ee1aad764ab00871",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 65,
+            "top": 769,
+            "width": 210,
+            "height": 271
+          },
+          "cutoutBounds": {
+            "left": 72,
+            "top": 31,
+            "width": 245,
+            "height": 316
+          }
+        },
+        {
+          "productId": 153,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_153_Horlicks-800gm-Pouch.webp",
+          "sha256": "237022320342aab040bab1cfd5d6005c1b131884520bec09843d1122181044eb",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 367,
+            "top": 700,
+            "width": 206,
+            "height": 335
+          },
+          "cutoutBounds": {
+            "left": 83,
+            "top": 31,
+            "width": 208,
+            "height": 338
+          }
+        },
+        {
+          "productId": 1301,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1301_Chocolate-Horlicks-500gm.webp",
+          "sha256": "c2a4fddb96876dd5178a239a3bd839dd2ef8c8072da38bfbe27967c6b8b51bb8",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 715,
+            "top": 675,
+            "width": 151,
+            "height": 360
+          },
+          "cutoutBounds": {
+            "left": 140,
+            "top": 57,
+            "width": 120,
+            "height": 286
+          }
+        },
+        {
+          "productId": 985,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_985_Mother-s-Horlicks-500g.webp",
+          "sha256": "7b8bc57a989c164191792c6df230c59a1b33cf7b7aa071e68d8dfcd4a2aa0284",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 975,
+            "top": 739,
+            "width": 230,
+            "height": 301
+          },
+          "silhouette": [
+            [
+              0.15,
+              0.028
+            ],
+            [
+              0.84,
+              0.028
+            ],
+            [
+              0.86,
+              0.08
+            ],
+            [
+              0.845,
+              0.97
+            ],
+            [
+              0.155,
+              0.97
+            ],
+            [
+              0.14,
+              0.08
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 53,
+            "top": 10,
+            "width": 275,
+            "height": 360
+          }
+        },
+        {
+          "productId": 1114,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1114_Womens-Plus-Horlicks-750gm.webp",
+          "sha256": "d45053ac207b988482fe584c71dcc6b3bacceddf7f2735ae8df1ab233c31ee1c",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1282,
+            "top": 710,
+            "width": 216,
+            "height": 330
+          },
+          "silhouette": [
+            [
+              0.235,
+              0.085
+            ],
+            [
+              0.762,
+              0.085
+            ],
+            [
+              0.78,
+              0.145
+            ],
+            [
+              0.768,
+              0.935
+            ],
+            [
+              0.233,
+              0.935
+            ],
+            [
+              0.226,
+              0.145
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 90,
+            "top": 34,
+            "width": 223,
+            "height": 341
+          }
+        }
+      ],
+      "master": "masters/beverages-label-preserved.png",
+      "set": "sets/beverages.png",
+      "variants": [
+        {
+          "width": 480,
+          "url": "/artwork/beverages-480.webp"
+        },
+        {
+          "width": 800,
+          "url": "/artwork/beverages-800.webp"
+        },
+        {
+          "width": 1200,
+          "url": "/artwork/beverages-1200.webp"
+        },
+        {
+          "width": 1600,
+          "url": "/artwork/beverages-1600.webp"
+        }
+      ],
+      "width": 1600,
+      "height": 1200,
+      "status": "local-original-label-composite",
+      "packagingQA": "Product faces are original source pixels; source resolution and source labelling limitations remain. No AI-generated packaging used.",
+      "referenceBoard": "references/beverages-final-sources.png",
+      "delivery": "/artwork/beverages-800.webp"
+    },
+    "cleaning": {
+      "route": "/products/category/cleaning",
+      "sources": [
+        {
+          "productId": 239,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_239_Surf-Excel-1Kg.webp",
+          "sha256": "5c6c1e5046a729efc35f3e329edcc06e2c464f6fd8c8e989800fda2890c2d4ef",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 114,
+            "top": 135,
+            "width": 193,
+            "height": 355
+          },
+          "cutoutBounds": {
+            "left": 106,
+            "top": 16,
+            "width": 189,
+            "height": 347
+          }
+        },
+        {
+          "productId": 244,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_244_Wheel-1kg.webp",
+          "sha256": "7cc0794951bcce521f7dfdc6a7cbe96ab8a13547f95f6f1951e1dcbcfc08e3f1",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 404,
+            "top": 175,
+            "width": 203,
+            "height": 315
+          },
+          "cutoutBounds": {
+            "left": 107,
+            "top": 56,
+            "width": 186,
+            "height": 288
+          }
+        },
+        {
+          "productId": 242,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_242_More-Light-1kg.webp",
+          "sha256": "a72ff47d53b0ab55935a2159a71c98d619cc652b8a200320ef0f4846c47de1e7",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 695,
+            "top": 204,
+            "width": 210,
+            "height": 286
+          },
+          "cutoutBounds": {
+            "left": 2,
+            "top": 5,
+            "width": 265,
+            "height": 361
+          }
+        },
+        {
+          "productId": 1337,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1337_Tide-Deep-Clean-1Kg.webp",
+          "sha256": "4712c9da191c27a4ad54aa87d4c684664881e3e00a0353767b7505c3a8a2e615",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 990,
+            "top": 165,
+            "width": 210,
+            "height": 325
+          },
+          "cutoutBounds": {
+            "left": 43,
+            "top": 5,
+            "width": 139,
+            "height": 215
+          }
+        },
+        {
+          "productId": 219,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_219_Ariel-Perfect-Wash-1Kg.webp",
+          "sha256": "71a769c2a3faba8c185529ee29cf7d115c8ab25350c0eaa9f6f5b5115600a24f",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1285,
+            "top": 206,
+            "width": 210,
+            "height": 284
+          },
+          "silhouette": [
+            [
+              0.2,
+              0.09
+            ],
+            [
+              0.8,
+              0.09
+            ],
+            [
+              0.79,
+              0.9
+            ],
+            [
+              0.2,
+              0.9
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 45,
+            "top": 20,
+            "width": 136,
+            "height": 184
+          }
+        },
+        {
+          "productId": 240,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_240_Henko-1kg-Surf.webp",
+          "sha256": "6be61fd3224671a9579ad56a23ef1f5c2b7aef64298834b1d2c25ff1ef87c89e",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 185,
+            "top": 630,
+            "width": 250,
+            "height": 390
+          },
+          "cutoutBounds": {
+            "left": 90,
+            "top": 29,
+            "width": 220,
+            "height": 343
+          }
+        },
+        {
+          "productId": 1503,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1503_Harpic-Power-Plus-1Ltr.webp",
+          "sha256": "a144ddb3c905db37e97b65cee5707c547021aa74d17bfb5f3084418474102985",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 572,
+            "top": 600,
+            "width": 156,
+            "height": 430
+          },
+          "cutoutBounds": {
+            "left": 138,
+            "top": 20,
+            "width": 132,
+            "height": 363
+          }
+        },
+        {
+          "productId": 1552,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1552_Exo-Liquid-250g.webp",
+          "sha256": "d962495be8803c7a66f537be8ce02112edf5f29a5dbef8aaaaf1f0fefc25de6a",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 924,
+            "top": 635,
+            "width": 153,
+            "height": 400
+          },
+          "cutoutBounds": {
+            "left": 70,
+            "top": 9,
+            "width": 78,
+            "height": 204
+          }
+        },
+        {
+          "productId": 1488,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1488_Pitambari.webp",
+          "sha256": "1297eb335e78eebb62830fbcc64109dd69c7e147d20ae76840af46837db18aba",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1230,
+            "top": 688,
+            "width": 240,
+            "height": 342
+          },
+          "cutoutBounds": {
+            "left": 73,
+            "top": 23,
+            "width": 235,
+            "height": 335
+          }
+        }
+      ],
+      "master": "masters/cleaning-label-preserved.png",
+      "set": "sets/cleaning.png",
+      "variants": [
+        {
+          "width": 480,
+          "url": "/artwork/cleaning-480.webp"
+        },
+        {
+          "width": 800,
+          "url": "/artwork/cleaning-800.webp"
+        },
+        {
+          "width": 1200,
+          "url": "/artwork/cleaning-1200.webp"
+        },
+        {
+          "width": 1600,
+          "url": "/artwork/cleaning-1600.webp"
+        }
+      ],
+      "width": 1600,
+      "height": 1200,
+      "status": "local-original-label-composite",
+      "packagingQA": "Product faces are original source pixels; source resolution and source labelling limitations remain. No AI-generated packaging used.",
+      "referenceBoard": "references/cleaning-final-sources.png",
+      "delivery": "/artwork/cleaning-800.webp"
+    },
+    "daily-items": {
+      "route": "/products/category/daily-items",
+      "sources": [
+        {
+          "productId": 1295,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_1295_Pamper-XL.webp",
+          "sha256": "86737cf00cc9aa582d96244f63c3195401f1617a3cf9a9c2ce7e43bbb59d23cc",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 186,
+            "top": 125,
+            "width": 348,
+            "height": 365
+          },
+          "cutoutBounds": {
+            "left": 16,
+            "top": 13,
+            "width": 190,
+            "height": 199
+          }
+        },
+        {
+          "productId": 348,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_348_Johnsons-Baby-Shampoo-200ml.webp",
+          "sha256": "d223d6f25862802e7b962cb1392249d67f5b93963b901c746f450e999c7ec7a5",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 181,
+            "top": 680,
+            "width": 199,
+            "height": 380
+          },
+          "cutoutBounds": {
+            "left": 54,
+            "top": 32,
+            "width": 192,
+            "height": 367
+          }
+        },
+        {
+          "productId": 356,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_356_Johnsons-Baby-Powder-100g.webp",
+          "sha256": "1430df128b5c333e1d4622facdf3f1c8f051ee22a7101040524289ec7360e311",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 589,
+            "top": 705,
+            "width": 143,
+            "height": 350
+          },
+          "silhouette": [
+            [
+              0.33,
+              0.095
+            ],
+            [
+              0.66,
+              0.095
+            ],
+            [
+              0.67,
+              0.16
+            ],
+            [
+              0.65,
+              0.21
+            ],
+            [
+              0.73,
+              0.25
+            ],
+            [
+              0.76,
+              0.32
+            ],
+            [
+              0.76,
+              0.87
+            ],
+            [
+              0.73,
+              0.9
+            ],
+            [
+              0.68,
+              0.915
+            ],
+            [
+              0.29,
+              0.915
+            ],
+            [
+              0.24,
+              0.89
+            ],
+            [
+              0.23,
+              0.85
+            ],
+            [
+              0.23,
+              0.32
+            ],
+            [
+              0.26,
+              0.25
+            ],
+            [
+              0.34,
+              0.21
+            ],
+            [
+              0.32,
+              0.16
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 57,
+            "top": 38,
+            "width": 134,
+            "height": 329
+          }
+        },
+        {
+          "productId": 345,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_345_Himalaya-Baby-Oil.webp",
+          "sha256": "116da9bf474451edd3ba6521d99dc1beede9601ef526131545ae006b83f3b493",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 1268,
+            "top": 630,
+            "width": 125,
+            "height": 410
+          },
+          "silhouette": [
+            [
+              0.44,
+              0.087
+            ],
+            [
+              0.57,
+              0.087
+            ],
+            [
+              0.58,
+              0.12
+            ],
+            [
+              0.58,
+              0.23
+            ],
+            [
+              0.62,
+              0.38
+            ],
+            [
+              0.63,
+              0.85
+            ],
+            [
+              0.62,
+              0.88
+            ],
+            [
+              0.4,
+              0.88
+            ],
+            [
+              0.39,
+              0.85
+            ],
+            [
+              0.39,
+              0.38
+            ],
+            [
+              0.435,
+              0.23
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 156,
+            "top": 34,
+            "width": 97,
+            "height": 319
+          }
+        },
+        {
+          "productId": 339,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_339_Himalaya-Baby-Cream.webp",
+          "sha256": "4133f503979c952d29a2b285ca14567118501d148ad103cd1341ca571abfc85e",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 601,
+            "top": 280,
+            "width": 98,
+            "height": 210
+          },
+          "silhouette": [
+            [
+              0.275,
+              0.02
+            ],
+            [
+              0.722,
+              0.02
+            ],
+            [
+              0.72,
+              0.12
+            ],
+            [
+              0.642,
+              0.81
+            ],
+            [
+              0.635,
+              0.965
+            ],
+            [
+              0.615,
+              0.98
+            ],
+            [
+              0.385,
+              0.98
+            ],
+            [
+              0.37,
+              0.965
+            ],
+            [
+              0.36,
+              0.81
+            ],
+            [
+              0.28,
+              0.12
+            ]
+          ],
+          "cutoutBounds": {
+            "left": 110,
+            "top": 8,
+            "width": 180,
+            "height": 385
+          }
+        },
+        {
+          "productId": 142,
+          "file": "/Volumes/D/ai-video/raw-footage/ASCK_Products_Images/POS_142_Zed-Black-Dhoop-Zipper.webp",
+          "crop": [
+            0.06,
+            0.06,
+            0.4,
+            0.43
+          ],
+          "sha256": "43c8046516b2eb73fbd2718b89846c6e88b15db8c9a9a3fd5e9e9c0995f69c9f",
+          "finishing": "Original RGB product pixels, exterior-background mask, proportional resize only; no label regeneration",
+          "placement": {
+            "left": 900,
+            "top": 700,
+            "width": 241,
+            "height": 350
+          },
+          "cutoutBounds": {
+            "left": 41,
+            "top": 0,
+            "width": 111,
+            "height": 161
+          }
+        }
+      ],
+      "master": "masters/daily-items-label-preserved.png",
+      "set": "sets/daily-items.png",
+      "variants": [
+        {
+          "width": 480,
+          "url": "/artwork/daily-items-480.webp"
+        },
+        {
+          "width": 800,
+          "url": "/artwork/daily-items-800.webp"
+        },
+        {
+          "width": 1200,
+          "url": "/artwork/daily-items-1200.webp"
+        },
+        {
+          "width": 1600,
+          "url": "/artwork/daily-items-1600.webp"
+        }
+      ],
+      "width": 1600,
+      "height": 1200,
+      "status": "local-original-label-composite",
+      "packagingQA": "Product faces are original source pixels; source resolution and source labelling limitations remain. No AI-generated packaging used.",
+      "referenceBoard": "references/daily-items-final-sources.png",
+      "delivery": "/artwork/daily-items-800.webp"
+    }
+  },
+  "omittedSources": [
+    {
+      "product": "MamyPoko",
+      "reason": "Supplied files are promotional montages, not standalone pack photos; no replacement packaging invented."
+    },
+    {
+      "productId": 23,
+      "reason": "Low-resolution cropped source; used a different supplied Zeeba variety with complete packaging."
+    },
+    {
+      "productId": 194,
+      "reason": "Bundled overlapping tea packs; excluded to avoid duplicate or cropped packaging."
+    }
+  ],
+  "validation": {
+    "opaqueSourcePixelsVerified": 2794725,
+    "products": 55,
+    "scenes": 7,
+    "deliveryVariants": 28,
+    "method": "automation/check-category-art.mjs; original RGB comparison before proportional resampling and delivery compression"
+  },
+  "heroMaster": "masters/hero-approved.png"
+}

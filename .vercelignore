@@ -4,4 +4,5 @@
 **/.next
 **/*.tsbuildinfo
 reports
+design-review
 .git

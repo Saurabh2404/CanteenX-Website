@@ -24,3 +24,14 @@ coverage/
 
 .vercel/
 .vercel
+
+# Local exploration and reproducible review intermediates.
+# Final scene masters, generated sets and final source boards are versioned.
+design-review/assets/
+design-review/artwork/
+design-review/prompts.json
+design-review/references/*
+!design-review/references/*-final-sources.png
+design-review/masters/cooking-foods.png
+design-review/masters/personal-care.png
+design-review/masters/cooking-items.png
