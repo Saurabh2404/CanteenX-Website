@@ -1515,3 +1515,126 @@ footer {
 .footer-bottom {
   margin-bottom: 0;
 }
+
+/* An editorial product collection, with quiet colour and readable price hierarchy. */
+.catalogue {
+  background: radial-gradient(ellipse at 95% 3%, #ede3c944, transparent 40%);
+}
+.collection-card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+  border-radius: 20px;
+  border-color: #e6e4d8;
+  background: #fffefb;
+  box-shadow: 0 5px 18px #203e3110;
+}
+.collection-card .product-image {
+  border-radius: 14px;
+  background: radial-gradient(ellipse at center, #fff 35%, #f0efe7);
+  margin-bottom: 18px;
+}
+.collection-card .product-image img {
+  padding: 27px;
+  transition: transform 0.35s ease;
+}
+.collection-card .badge {
+  background: #254d3a;
+  color: #fff;
+  border-radius: 30px;
+  padding: 7px 10px;
+  font-size: 11px;
+  top: 10px;
+  left: 10px;
+}
+.collection-card > small {
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-size: 10px;
+  color: #746954;
+}
+.collection-card .product-title {
+  font-size: 16px;
+  min-height: 48px;
+  line-height: 1.5;
+}
+.collection-card .popular-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #726140;
+  font-size: 11px;
+}
+.collection-card > strong {
+  margin-top: auto;
+  padding-top: 14px;
+  font-size: 23px;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.collection-card .product-saving {
+  font-size: 12px;
+  color: #38664d;
+  margin-top: 4px;
+}
+.product-details-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  padding-top: 13px;
+  border-top: 1px solid #e9e7dd;
+  font-size: 12px;
+  font-weight: 600;
+  color: #254d3a;
+}
+.collection-card:focus-within {
+  outline: 2px solid #89632d;
+  outline-offset: 3px;
+}
+.best-sellers .category-grid {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+@media (hover: hover) {
+  .collection-card:hover {
+    box-shadow: 0 14px 30px #203e311c;
+  }
+  .collection-card:hover .product-image img {
+    transform: scale(1.05);
+  }
+}
+@media (max-width: 640px) {
+  .collection-card {
+    padding: 11px;
+    border-radius: 15px;
+  }
+  .collection-card .product-image img {
+    padding: 19px;
+  }
+  .collection-card .product-title {
+    font-size: 13px;
+    min-height: 58px;
+  }
+  .collection-card > strong {
+    font-size: 20px;
+  }
+  .collection-card .badge {
+    font-size: 9px;
+    padding: 5px 7px;
+    top: 6px;
+    left: 6px;
+  }
+  .best-sellers .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .collection-card,
+  .collection-card img {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
