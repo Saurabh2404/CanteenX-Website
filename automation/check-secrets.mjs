@@ -41,6 +41,9 @@ async function scan(dir) {
     const content = await fs.readFile(target, "utf8");
     if (
       secrets.some((value) => content.includes(value)) ||
+      /\b(?:password|passwd|pwd)\b\s*[:=]\s*(["'])[^'"\r\n]{4,}\1/i.test(
+        content,
+      ) ||
       /mongodb(?:\+srv)?:\/\/[^\s/:]+:[^\s@]+@|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|AIza[\w-]{35}|gh[pousr]_[A-Za-z0-9]{30,}/.test(
         content,
       )
