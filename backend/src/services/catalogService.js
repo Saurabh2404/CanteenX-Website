@@ -1,3 +1,4 @@
+import { selectHomeFavourites } from "../utils/homeFavourites.js";
 import { getHeroMetadata } from "./heroService.js";
 import { createSnapshotCache } from "../utils/snapshotCache.js";
 import {
@@ -132,7 +133,9 @@ export async function getHomeData() {
     heroImage,
     categoryProducts: uniqueCategoryPhotos(data.products),
     bestSellers: data.popularityAvailable
-      ? discountedBestSellers(data.products).slice(0, 4).map(publicProduct)
+      ? selectHomeFavourites(discountedBestSellers(data.products)).map(
+          publicProduct,
+        )
       : [],
   };
 }

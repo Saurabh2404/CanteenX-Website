@@ -210,31 +210,33 @@ export default function Home({
           favourites and discover something useful for every day.
         </p>
         <div className="category-grid">
-          {categories.map((c, i) => (
-            <Link
-              className="category"
-              key={c.slug}
-              href={`/products/category/${c.slug}`}
-              prefetch={false}
-            >
-              <div
-                className={`category-image category-preview category-tone-${c.tone}`}
+          {categories
+            .filter((c) => c.slug !== "daily-items")
+            .map((c, i) => (
+              <Link
+                className="category"
+                key={c.slug}
+                href={`/products/category/${c.slug}`}
+                prefetch={false}
               >
-                <span className="category-number">0{i + 1}</span>
-                <CategoryArtwork slug={c.slug} name={c.name} />
-              </div>
-              <div className="category-title">
-                <div>
-                  <h3>{c.name}</h3>
-                  <span className="category-hindi" lang="hi">
-                    {c.hindi}
-                  </span>
+                <div
+                  className={`category-image category-preview category-tone-${c.tone}`}
+                >
+                  <span className="category-number">0{i + 1}</span>
+                  <CategoryArtwork slug={c.slug} name={c.name} />
                 </div>
-                <ArrowUpRight size={21} />
-              </div>
-              <p>{c.detail}</p>
-            </Link>
-          ))}
+                <div className="category-title">
+                  <div>
+                    <h3>{c.name}</h3>
+                    <span className="category-hindi" lang="hi">
+                      {c.hindi}
+                    </span>
+                  </div>
+                  <ArrowUpRight size={21} />
+                </div>
+                <p>{c.detail}</p>
+              </Link>
+            ))}
         </div>
       </section>
       {bestSellers.length > 0 && (
@@ -245,7 +247,7 @@ export default function Home({
               <h2>Our community’s favourites.</h2>
             </div>
             <span className="muted">
-              Most sold · last 90 days · At least 10% off
+              Everyday favourites · At least 10% off
             </span>
           </div>
           <div className="category-grid">
