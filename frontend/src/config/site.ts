@@ -15,7 +15,7 @@ export const site = {
   reviewUrl: "https://www.google.com/maps?cid=1937612327649874251",
   hours: "Every day, 10:00 AM–8:30 PM",
   plusCode: "673R+5C Kanti Khurd, Bihar",
-  facebookUrl: "https://www.facebook.com/profile.php?id=61593315582446",
+  facebookUrl: "https://www.facebook.com/ardhsainikcanteenkanti/",
   instagramUrl: "https://www.instagram.com/ardhsainikcanteenkanti/",
   youtubeUrl: "https://www.youtube.com/@ardhsainikcanteenkanti",
 };
